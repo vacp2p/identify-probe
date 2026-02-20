@@ -1,0 +1,20 @@
+[package]
+name = "quic_identify_probe"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal", "time"] }
+futures = "0.3"
+anyhow = "1"
+
+libp2p = { version = "0.54", features = [
+    "tokio",
+    "quic",
+    "identify",
+    "dns",
+    "noise",
+    "yamux",
+    "ping",
+    "macros"
+] }
